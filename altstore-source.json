@@ -16,6 +16,15 @@
       "tintColor": "#1EA7FD",
       "versions": [
         {
+          "version": "0.9.23",
+          "buildVersion": "47",
+          "date": "2026-11-29T12:36:52Z",
+          "localizedDescription": "0.9.23: Uber Quest progress",
+          "size": 3005214,
+          "minOSVersion": "17.0",
+          "downloadURL": "https://github.com/klown1214/gig-command-releases/releases/download/v0.9.23-47/GigCommand-0.9.23-47.ipa"
+        },
+        {
           "version": "0.9.22",
           "buildVersion": "46",
           "date": "2026-11-29T12:30:19Z",
@@ -50,15 +59,6 @@
           "size": 2977832,
           "minOSVersion": "17.0",
           "downloadURL": "https://github.com/klown1214/gig-command-releases/releases/download/v0.9.19-43/GigCommand-0.9.19-43.ipa"
-        },
-        {
-          "version": "0.9.18",
-          "buildVersion": "42",
-          "date": "2026-11-27T23:31:51Z",
-          "localizedDescription": "0.9.18: widget finds the shared App Group (was stuck at $0)",
-          "size": 2977416,
-          "minOSVersion": "17.0",
-          "downloadURL": "https://github.com/klown1214/gig-command-releases/releases/download/v0.9.18-42/GigCommand-0.9.18-42.ipa"
         }
       ],
       "appPermissions": {
